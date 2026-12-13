@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ahxcjd-blog.vercel.app/sitemap.xml
+Sitemap: https://ahxcjd.github.io/sitemap.xml
