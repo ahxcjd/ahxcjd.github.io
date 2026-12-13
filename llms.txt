@@ -6,14 +6,14 @@
 
 默认分类
 
-- [今天是个网站成立 的日子](https://cerulean-bienenstitch-04aa07.netlify.app/post/jin-tian-shi-ge-wang-zhan-cheng-li-de-ri-zi/): 2026.11.7，我的博客设立了，我喜欢博客，也希望大家来这里看看。我会发布一些好东西和好物品
-- [不造电池](https://cerulean-bienenstitch-04aa07.netlify.app/post/电池/): 围绕动力电池这一新能源汽车的“心脏”，整车企业与动力电池企业之间的“拉锯战”从未止步。近期，随着理想、小米、零跑、小鹏等整车企业进一步喊出“自研电池”的口号，行业对动力电池发展走向的讨论再次被点燃。 这几家新入局动力电池的车企，均未涉足电芯制造这一核心环节，只是与电池企业合资建设电芯产线。因此，不少观点认为，当前的车企“自研电池”只是一种营销噱头，不触及核心。但整车企业则称，“自研电池”不意味着&hellip;
+- [今天是个网站成立 的日子](https://ahxcjd.github.io/post/jin-tian-shi-ge-wang-zhan-cheng-li-de-ri-zi/): 2026.11.7，我的博客设立了，我喜欢博客，也希望大家来这里看看。我会发布一些好东西和好物品
+- [不造电池](https://ahxcjd.github.io/post/电池/): 围绕动力电池这一新能源汽车的“心脏”，整车企业与动力电池企业之间的“拉锯战”从未止步。近期，随着理想、小米、零跑、小鹏等整车企业进一步喊出“自研电池”的口号，行业对动力电池发展走向的讨论再次被点燃。 这几家新入局动力电池的车企，均未涉足电芯制造这一核心环节，只是与电池企业合资建设电芯产线。因此，不少观点认为，当前的车企“自研电池”只是一种营销噱头，不触及核心。但整车企业则称，“自研电池”不意味着&hellip;
 
 ## Other posts
 
-- [念念不忘，必有回响 —— Gridea Pro，我们回来了](https://cerulean-bienenstitch-04aa07.netlify.app/post/hello-gridea-pro/): 你好，欢迎来到 Gridea Pro。 如果你正在读这篇文章，说明你已经迈出了最重要的一步——决定拥有一个属于自己的博客。
-- [测试发文章](https://cerulean-bienenstitch-04aa07.netlify.app/post/ce-shi-fa-wen-zhang/): token 交换失败: Post “[https://api.vercel.com/v2/oauth/access\_token](https://api.vercel.com/v2/oauth/access_token)”: proxyconnect tcp: &hellip;
-- [Gridea Pro 完全上手指南 —— 从写作到发布，一篇搞定](https://cerulean-bienenstitch-04aa07.netlify.app/post/quick-start/): 这篇指南会带你一步一步熟悉 Gridea Pro 的界面和操作，从写第一篇文章到把博客发布到互联网上。
-- [都 2026 年了，我们为什么还要写博客](https://cerulean-bienenstitch-04aa07.netlify.app/post/why-we-write/): 你有没有过这样的时刻—— 某天深夜，突然想起一个很久没联系的人，想跟他说点什么，却发现你们之间已经隔了太多年的空白，连开口的理由都找不到了。
-- [独立博客没有死，正在死的是平庸的博客](https://cerulean-bienenstitch-04aa07.netlify.app/post/indie-blog-is-not-dead/): 你可能听过很多次这样的说法：“博客已经过时了”、“现在谁还看博客”、“有公众号和小红书就够了”。 但事实是——2026 年的今天，全球有超过 6 亿个博客，每天产生 750 万篇新文章，77% 的互联网用户仍然在定期阅读博客。 博客从未死过。真正在死的，是那些没有灵魂的博客。
-- [我为什么复活了 Gridea —— 每个想写点什么的人，都值得一个更简单的开始](https://cerulean-bienenstitch-04aa07.netlify.app/post/why-i-revived-gridea/): 2022 年 5 月 17 日，Gridea 发布了它的最后一个版本 v0.9.3。 此后，再也没有更新过。Issues 无人回复，PR 无人合并。一个曾经帮助 28,000 多位用户搭建了自己博客的工具，就这样安静地停在了那里。 我是那 28,000 人中的一个。
+- [念念不忘，必有回响 —— Gridea Pro，我们回来了](https://ahxcjd.github.io/post/hello-gridea-pro/): 你好，欢迎来到 Gridea Pro。 如果你正在读这篇文章，说明你已经迈出了最重要的一步——决定拥有一个属于自己的博客。
+- [测试发文章](https://ahxcjd.github.io/post/ce-shi-fa-wen-zhang/): token 交换失败: Post “[https://api.vercel.com/v2/oauth/access\_token](https://api.vercel.com/v2/oauth/access_token)”: proxyconnect tcp: &hellip;
+- [Gridea Pro 完全上手指南 —— 从写作到发布，一篇搞定](https://ahxcjd.github.io/post/quick-start/): 这篇指南会带你一步一步熟悉 Gridea Pro 的界面和操作，从写第一篇文章到把博客发布到互联网上。
+- [都 2026 年了，我们为什么还要写博客](https://ahxcjd.github.io/post/why-we-write/): 你有没有过这样的时刻—— 某天深夜，突然想起一个很久没联系的人，想跟他说点什么，却发现你们之间已经隔了太多年的空白，连开口的理由都找不到了。
+- [独立博客没有死，正在死的是平庸的博客](https://ahxcjd.github.io/post/indie-blog-is-not-dead/): 你可能听过很多次这样的说法：“博客已经过时了”、“现在谁还看博客”、“有公众号和小红书就够了”。 但事实是——2026 年的今天，全球有超过 6 亿个博客，每天产生 750 万篇新文章，77% 的互联网用户仍然在定期阅读博客。 博客从未死过。真正在死的，是那些没有灵魂的博客。
+- [我为什么复活了 Gridea —— 每个想写点什么的人，都值得一个更简单的开始](https://ahxcjd.github.io/post/why-i-revived-gridea/): 2022 年 5 月 17 日，Gridea 发布了它的最后一个版本 v0.9.3。 此后，再也没有更新过。Issues 无人回复，PR 无人合并。一个曾经帮助 28,000 多位用户搭建了自己博客的工具，就这样安静地停在了那里。 我是那 28,000 人中的一个。
