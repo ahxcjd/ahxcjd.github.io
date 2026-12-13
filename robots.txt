@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ahxcjd.github.io/sitemap.xml
+Sitemap: https://incredible-sunshine-b2cf83.netlify.app/sitemap.xml
