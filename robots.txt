@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ahxcjd.github.io/sitemap.xml
+Sitemap: https://cerulean-bienenstitch-04aa07.netlify.app/sitemap.xml
